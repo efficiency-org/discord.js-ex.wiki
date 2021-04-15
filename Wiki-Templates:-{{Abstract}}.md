@@ -7,8 +7,6 @@ These are templates to use across this wiki, collaborators!
 
 ---
 
----
-
 ## `...`
 
 ---
@@ -23,7 +21,5 @@ These are templates to use across this wiki, collaborators!
 ---
 
 ## `...`
-
----
 
 ---
