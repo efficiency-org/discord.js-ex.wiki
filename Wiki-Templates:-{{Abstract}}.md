@@ -1,6 +1,7 @@
+[Wiki Templates]: https://github.com/efficiency-org/discord.js-ex/wiki/Wiki-Templates
 [Abstract]: https://github.com/efficiency-org/discord.js-ex/wiki/Wiki-Templates:-%7B%7BAbstract%7D%7D
 
-# Wiki Templates
+# [Wiki Templates][Wiki Templates]
 
 These are templates to use across this wiki, collaborators!
 
@@ -22,5 +23,7 @@ These are templates to use across this wiki, collaborators!
 ---
 
 ## `...`
+
+---
 
 ---
