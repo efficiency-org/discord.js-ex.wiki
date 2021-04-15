@@ -6,7 +6,11 @@ These are templates to use across this wiki, collaborators!
 
 ---
 
-...
+---
+
+## `...`
+
+---
 
 ## --> [`{{Abstract}}`][Abstract] <--
 
@@ -15,4 +19,8 @@ These are templates to use across this wiki, collaborators!
 ***Hey!** This feature is abstract, meaning it's not used alone, and instead used as a starting point for other, non-abstract features!*
 ```
 
-...
+---
+
+## `...`
+
+---
