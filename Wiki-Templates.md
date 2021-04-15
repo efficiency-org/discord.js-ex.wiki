@@ -4,9 +4,9 @@ These are templates to use across this wiki, collaborators!
 
 ---
 
-## {{Abstract}}
+## `{{Abstract}}`
 
-```md
+```markdown
 [ABSTRACT]
-***Hey!** This feature is abstract, meaning it's not used on its own, and instead a starting point for other, non-abstract features!
+***Hey!** This feature is abstract, meaning it's not used alone, and instead used as a starting point for other, non-abstract features!*
 ```
